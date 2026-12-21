@@ -1,8 +1,5 @@
-<<<<<<< HEAD
-# Bangladesh Dengue Forecasting — Proposal Draft
-=======
-# Bangladesh Dengue Forecasting — Main Baseline
->>>>>>> main
+
+# Bangladesh Dengue Forecasting
 
 Repository for studying daily dengue case dynamics in Bangladesh using regression-based time-series modeling.
 
