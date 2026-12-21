@@ -1,4 +1,4 @@
-﻿# Project Proposal: Daily Dengue Forecasting in Bangladesh
+# Project Proposal: Daily Dengue Forecasting in Bangladesh
 
 ## Research Question
 Can historical daily dengue case counts and lagged temporal features forecast short-term daily dengue admissions in Bangladesh using regression models?
