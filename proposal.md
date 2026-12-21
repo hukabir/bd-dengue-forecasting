@@ -1,4 +1,5 @@
 # Project Proposal: Daily Dengue Forecasting in Bangladesh
+https://www.kaggle.com/datasets/jisangain/bangladesh-daily-and-searo-monthly-dengue-cases?select=Bangladesh_daily.csv
 
 ## Research Question
 Can historical daily dengue case counts and lagged temporal features forecast short-term daily dengue admissions in Bangladesh using regression models?
