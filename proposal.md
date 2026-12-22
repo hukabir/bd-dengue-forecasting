@@ -12,4 +12,8 @@ Can historical daily dengue case counts and lagged temporal features forecast sh
 1. DGHS / WHO Bangladesh dengue surveillance reporting on seasonal monsoon peaks and reporting lags.
 2. Published dengue time-series regression studies using lagged case counts and time-aware validation.
 
-Scope / Future Work: Primary modeling focuses on regression; severity classification and seasonal clustering may be explored as secondary extensions (basic NLP is out of scope for this tabular dataset).
+## Scope / Future Work: 
+Primary modeling focuses on regression; severity classification and seasonal clustering may be explored as secondary extensions (basic NLP is out of scope for this tabular dataset).
+
+## Document Status:
+Finalized for submission.
