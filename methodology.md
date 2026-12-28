@@ -4,9 +4,9 @@
 How accurately can lagged meteorological and historical surveillance features forecast dengue case counts/severity in Bangladesh, and how do linear/tree-based models compare across evaluation metrics?
 
 ## 2. Dataset Description
-- **Source:** Repository `data/` directory (verify exact filenames in the notebook).
+- **Source:** Repository `data/` directory `data/Bangladesh_daily.csv`.
 - **Features:** Date/time indicators, climate/weather variables (temperature, rainfall/precipitation, humidity), and prior case/severity indicators.
-- **Target:** Dengue case count or severity indicator (confirm exact column name after inspection).
+- **Target:** Dengue case count or severity indicator `cases`.
 - **Size & Limitations:** Reporting delays, under-reporting of mild/untested cases, missing socioeconomic or vector-control variables, and leakage risk if lags are not computed chronologically.
 
 ## 3. Data Cleaning Plan
